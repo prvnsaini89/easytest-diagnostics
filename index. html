@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EasyTest Diagnostics | Home Sample Collection</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Arial,sans-serif;color:#19334d;background:#fff}
+header{display:flex;justify-content:space-between;align-items:center;padding:20px 7%;border-bottom:1px solid #edf1f5;gap:15px}
+.logo{font-size:22px;font-weight:700;color:#1479c9}
+nav{display:flex;gap:22px;align-items:center;flex-wrap:wrap}
+a{text-decoration:none;color:#334c63;font-size:14px}
+.btn{background:#1685d4;color:white;padding:13px 20px;border-radius:8px;border:0;cursor:pointer;font-weight:bold}
+.lang{border:1px solid #dce6ef;background:white;padding:9px;border-radius:7px;cursor:pointer}
+.hero{background:#f1f8ff;padding:85px 8%;display:flex;align-items:center;justify-content:space-between;gap:35px}
+.hero-content{max-width:570px}
+.tag{color:#1685d4;font-weight:bold;font-size:14px}
+h1{font-size:48px;line-height:1.18;margin:20px 0}
+.hero p{font-size:17px;line-height:1.7;color:#607487;margin-bottom:25px}
+.hero-art{width:300px;height:260px;background:#d9edff;border-radius:35px;display:flex;align-items:center;justify-content:center;font-size:95px}
+section{padding:65px 8%;text-align:center}
+h2{font-size:30px;margin-bottom:12px}
+.sub{color:#758697;margin-bottom:35px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{border:1px solid #e4edf4;border-radius:13px;padding:27px;text-align:left}
+.card .emoji{font-size:32px;margin-bottom:15px}
+.card h3{margin-bottom:10px}
+.card p{color:#718397;line-height:1.6;font-size:14px}
+.booking{background:#f1f8ff}
+form{max-width:550px;margin:auto;text-align:left;background:white;padding:28px;border-radius:14px}
+label{display:block;margin:15px 0 7px;font-size:14px;font-weight:bold}
+input,select,textarea{width:100%;padding:13px;border:1px solid #dce5ed;border-radius:7px;font-size:15px}
+form button{width:100%;margin-top:20px}
+footer{background:#17344e;color:white;padding:30px 8%;text-align:center;line-height:2}
+@media(max-width:700px){
+header{flex-wrap:wrap;padding:17px 5%}
+nav{gap:13px}
+.hero{padding:55px 6%;flex-direction:column;text-align:center}
+h1{font-size:36px}
+.hero-art{width:220px;height:180px;font-size:70px}
+section{padding:50px 6%}
+.cards{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">EasyTest Diagnostics</div>
+<nav>
+<a href="#home" data-en="Home" data-hi="होम">Home</a>
+<a href="#tests" data-en="Tests" data-hi="टेस्ट">Tests</a>
+<a href="#about" data-en="About Us" data-hi="हमारे बारे में">About Us</a>
+<a href="#contact" data-en="Contact" data-hi="संपर्क">Contact</a>
+<button class="lang" onclick="toggleLang()">EN | हिंदी</button>
+</nav>
+</header>
+
+<div class="hero" id="home">
+<div class="hero-content">
+<span class="tag" data-en="YOUR HEALTH, OUR PRIORITY" data-hi="आपका स्वास्थ्य, हमारी प्राथमिकता">YOUR HEALTH, OUR PRIORITY</span>
+<h1 data-en="Quality Healthcare, Right at Your Doorstep." data-hi="बेहतर स्वास्थ्य सेवाएँ, आपके घर तक।">Quality Healthcare, Right at Your Doorstep.</h1>
+<p data-en="Book your blood tests from the comfort of your home. Our sample collection service makes healthcare easier." data-hi="अपने घर से ही ब्लड टेस्ट बुक करें। हमारी होम सैंपल कलेक्शन सेवा स्वास्थ्य जाँच को आसान बनाती है।">Book your blood tests from the comfort of your home. Our sample collection service makes healthcare easier.</p>
+<a href="#booking" class="btn" data-en="Book Home Collection" data-hi="घर से सैंपल बुक करें">Book Home Collection</a>
+</div>
+<div class="hero-art">🧪</div>
+</div>
+
+<section id="tests">
+<h2 data-en="Our Services" data-hi="हमारी सेवाएँ">Our Services</h2>
+<p class="sub" data-en="Healthcare services made simple." data-hi="स्वास्थ्य सेवाएँ अब आसान।">Healthcare services made simple.</p>
+<div class="cards">
+<div class="card"><div class="emoji">🩸</div><h3>Blood Tests</h3><p>Routine and specialised blood testing services.</p></div>
+<div class="card"><div class="emoji">🏠</div><h3>Home Collection</h3><p>Convenient sample collection at your doorstep.</p></div>
+<div class="card"><div class="emoji">🔬</div><h3>Health Checkups</h3><p>Explore health checkup options for your needs.</p></div>
+</div>
+</section>
+
+<section class="booking" id="booking">
+<h2 data-en="Book Your Home Collection" data-hi="घर से सैंपल कलेक्शन बुक करें">Book Your Home Collection</h2>
+<p class="sub" data-en="Fill in your details to request a booking." data-hi="बुकिंग के लिए अपनी जानकारी भरें।">Fill in your details to request a booking.</p>
+<form onsubmit="event.preventDefault();alert('This is a demo form. Online booking is not active yet.');">
+<label data-en="Patient Name" data-hi="मरीज का नाम">Patient Name</label>
+<input required placeholder="Enter your name">
+<label data-en="Mobile Number" data-hi="मोबाइल नंबर">Mobile Number</label>
+<input required type="tel" placeholder="Enter mobile number">
+<label data-en="Select Test" data-hi="टेस्ट चुनें">Select Test</label>
+<select><option>Choose a test</option><option>CBC</option><option>Thyroid Profile</option><option>Lipid Profile</option><option>Diabetes Test</option></select>
+<label data-en="Address" data-hi="पता">Address</label>
+<textarea rows="3" placeholder="Enter your address"></textarea>
+<label data-en="Preferred Date" data-hi="पसंदीदा तारीख">Preferred Date</label>
+<input type="date">
+<button class="btn" type="submit" data-en="Request Booking" data-hi="बुकिंग का अनुरोध करें">Request Booking</button>
+</form>
+</section>
+
+<section id="about">
+<h2 data-en="About EasyTest Diagnostics" data-hi="EasyTest Diagnostics के बारे में">About EasyTest Diagnostics</h2>
+<p class="sub" data-en="Making diagnostic services more convenient and accessible." data-hi="डायग्नोस्टिक सेवाओं को आसान और सुलभ बनाना।">Making diagnostic services more convenient and accessible.</p>
+</section>
+
+<footer id="contact">
+<h3>EasyTest Diagnostics</h3>
+<p data-en="Your health matters to us." data-hi="आपका स्वास्थ्य हमारे लिए महत्वपूर्ण है।">Your health matters to us.</p>
+<p>Contact details coming soon</p>
+<p>© 2026 EasyTest Diagnostics</p>
+</footer>
+
+<script>
+let hindi=false;
+function toggleLang(){
+hindi=!hindi;
+document.querySelectorAll('[data-en]').forEach(el=>{
+el.textContent=hindi?el.dataset.hi:el.dataset.en;
+});
+document.documentElement.lang=hindi?'hi':'en';
+}
+</script>
+</body>
+</html>
